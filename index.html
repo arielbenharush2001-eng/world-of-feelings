@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The World of Feelings</title>
+<meta name="description" content="Interactive English lesson about feelings for second graders">
+<meta name="author" content="Ariel Ben Harush">
+<meta name="copyright" content="© 2026 Ariel Ben Harush">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<div id="stage">
+  <header id="bar">
+    <button class="ib" id="bHome" aria-label="Home"></button>
+    <nav id="path" aria-label="Lesson steps"></nav>
+    <div id="jar" aria-live="polite" title="Class stars"><span id="jarIcon"></span><b id="jarN">0</b></div>
+    <button class="ib" id="bNote" aria-label="Teacher notes" title="הנחיות למורה"></button>
+    <button class="ib" id="bFull" aria-label="Full screen" title="מסך מלא"></button>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <aside id="note" dir="rtl" lang="he" hidden></aside>
+</div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<noscript>This lesson needs JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
